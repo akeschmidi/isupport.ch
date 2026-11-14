@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzerklärung – CycleLine | iSupport.ch</title>
+    <meta name="description" content="Datenschutzerklärung der iPhone-App CycleLine: Standort, lokale Speicherung, optionales Teilen von Fahrten und Drittanbieter.">
+    <meta name="theme-color" content="#f5f5f7">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/Profilbilder/ProfilFoto_Blau.png">
+    <link rel="apple-touch-icon" href="images/Profilbilder/ProfilFoto_Blau.png">
+</head>
+<body>
+    <a class="skip-link" href="#main">Zum Inhalt</a>
+
+    <header class="site-header">
+        <nav class="nav container" aria-label="Hauptnavigation">
+            <a href="index.html" class="nav-logo">
+                <img src="images/Profilbilder/ProfilFoto_Blau.png" alt="" width="32" height="32">
+                <span>iSupport.ch</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html#apps">Apps</a></li>
+                <li><a href="index.html#about">Über mich</a></li>
+                <li><a href="index.html#contact" class="nav-cta">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="section">
+        <div class="container legal">
+            <h1>Datenschutzerklärung — CycleLine</h1>
+            <p><strong>Stand:</strong> 22. August 2026<br>
+            <strong>App:</strong> CycleLine (iOS)<br>
+            <strong>Anbieter:</strong> Stefan Schwinghammer<br>
+            <strong>Kontakt:</strong> <a href="mailto:info@isupport.ch">info@isupport.ch</a></p>
+            <p>Diese Erklärung beschreibt, welche Daten CycleLine verarbeitet. Es gibt <strong>kein Benutzerkonto</strong>, <strong>kein Tracking zu Werbezwecken</strong> und <strong>keine Weitergabe an Werbenetzwerke</strong>.</p>
+
+            <h2 id="kurzueberblick">1. Kurzüberblick</h2>
+            <div class="legal-table">
+                <table>
+                    <thead>
+                        <tr><th scope="col">Thema</th><th scope="col">Inhalt</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Konto</td><td>Keins</td></tr>
+                        <tr><td>Tracking / Werbung</td><td>Nein</td></tr>
+                        <tr><td>Standort</td><td>Ja — für Navigation und Karte</td></tr>
+                        <tr><td>Speicherung</td><td>Überwiegend <strong>lokal</strong> auf dem Gerät</td></tr>
+                        <tr><td>Drittanbieter-Server</td><td>Karten, Routing, POIs, Höhe (<a href="#drittanbieter">siehe unten</a>)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="daten">2. Welche Daten verarbeitet werden</h2>
+
+            <h3>2.1 Standort (genauer Standort)</h3>
+            <ul>
+                <li><strong>Zweck:</strong> Position auf der Karte, Turn-by-Turn-Navigation, Off-Route-Erkennung, Neuberechnung, Nearby-Radrouten, Adresssuche in der Nähe, Live Activity / Widget während der Fahrt.</li>
+                <li><strong>Berechtigung:</strong> „Bei Nutzung“; optional „Immer“ für zuverlässige Navigation bei gesperrtem Display und Hintergrund-Updates.</li>
+                <li><strong>Speicherung:</strong> Fahrten-Tracks und geplante Routen werden <strong>lokal</strong> als GPX auf dem Gerät abgelegt (sofern du sie speicherst bzw. die App eine Fahrt automatisch sichert). Nur mit eingeschaltetem „Statistiken teilen“ (2.5) werden Fahrten zusätzlich auf unseren Server hochgeladen.</li>
+                <li><strong>Weitergabe an Server:</strong> Während Online-Routing / Neuberechnung können Start-, Via- und Zielkoordinaten an den Routing-Dienst (BRouter) gesendet werden. Bei Kartenkacheln und POI-Abfragen wird der Kartenausschnitt bzw. ein Korridor um die Route an die jeweiligen Dienste übermittelt. Reverse-Geocoding von Straßennamen nutzt Apples Systemdienste (<code>CLGeocoder</code>).</li>
+            </ul>
+
+            <h3>2.2 Einstellungen &amp; App-Nutzung</h3>
+            <ul>
+                <li>Sprachansagen, Haptik, Routing-Profil, Kartenstil, Offline-Pack-Metadaten u. Ä. in <code>UserDefaults</code> / App Group (lokal).</li>
+                <li>POIs entlang geladener Routen (öffentliche OpenStreetMap-Daten) in einer lokalen Datenbank, pro Kartenzelle von etwa 1 km. Daraus ist ablesbar, in welchen Gegenden Routen geladen wurden. Bleibt höchstens 90 Tage, nicht im iCloud-Backup, wird beim Löschen der App entfernt.</li>
+                <li>Keine Analyse-SDKs, kein Advertising Identifier, kein ATT-Tracking.</li>
+            </ul>
+
+            <h3>2.3 Audiodaten</h3>
+            <ul>
+                <li>Sprachansagen über die <strong>System-Sprachausgabe</strong> (<code>AVSpeechSynthesizer</code>). Es werden keine Sprachaufnahmen gespeichert oder an Dritte gesendet.</li>
+            </ul>
+
+            <h3>2.4 Dateien (GPX) und geteilte Routen</h3>
+            <ul>
+                <li>Import und Export von GPX-Dateien liegen in deiner Kontrolle (Dateien-App, Teilen-Sheet). Exportierte Dateien teilst du selbst mit anderen Apps oder Personen.</li>
+                <li><strong>Route teilen (QR / Link):</strong> Die Geometrie der Route steckt im Link (<code>cycleline://…</code>) bzw. im QR-Code. CycleLine betreibt dafür <strong>keinen eigenen Server</strong>. Wer den Code oder Link hat, kann die Strecke in CycleLine öffnen. Kamera nur lokal zum Scannen, keine Fotos werden gespeichert oder hochgeladen.</li>
+            </ul>
+
+            <h3>2.5 Statistiken teilen (optional, standardmäßig aus)</h3>
+            <ul>
+                <li><strong>Opt-in:</strong> Nur wenn du unter Einstellungen → Statistiken teilen „Meine Statistiken teilen“ einschaltest oder dem Dialog „Fahrten mit der Community teilen?“ zustimmst. Neue Installationen senden bis zu deiner Zustimmung keine Fahrten. Alle geteilten Fahrten erscheinen auf der Community-Karte, auch die von Geräten, die vor der Community-Karte nur dem Teilen mit CycleLine zugestimmt haben. Diese werden nach dem Update einmal informiert; „Nicht teilen“ schaltet das Teilen aus und nimmt die Fahrten von der Karte.</li>
+                <li><strong>Was übertragen wird:</strong> Pro Fahrt die GPS-Spur (GPX), Streckenname, Datum, Distanz, Zeiten und Höhenmeter. Dazu ein <strong>pseudonymer Geräte-Hash</strong> (SHA-256 der <code>identifierForVendor</code>), über den der Server dein Gerät wiedererkennt. Es gibt <strong>kein Konto</strong>, keine E-Mail, keinen Namen.</li>
+                <li><strong>Wohin:</strong> Auf den CycleLine-Server <code>api.cycleline.ch</code> (HTTPS). Der Zugriffsschlüssel liegt im Keychain deines Geräts.</li>
+                <li><strong>Löschen:</strong> Eine lokal gelöschte Fahrt wird auch auf dem Server entfernt. Unter Einstellungen → Statistiken teilen → „Geteilte Daten löschen“ entfernst du alle deine Fahrten und den Zugangsschlüssel vom Server. Lokale Fahrten bleiben dabei erhalten.</li>
+                <li><strong>Community-Karte:</strong> Nach der neuen Zustimmung sind alle neuen und bereits hochgeladenen GPS-Spuren für andere teilende CycleLine-Nutzer sichtbar, <strong>einschliesslich Start und Ziel</strong>, ohne räumliche Kappung oder Mindestanzahl Geräte. Dadurch kann auch dein Zuhause erkennbar werden. Andere erhalten nur die Geometrie, keine Namen, Gerätekennungen, Zeiten oder Fahrt-IDs. Die Ansicht ist standardmässig aus. Geladene Community-Geometrien werden nur im Arbeitsspeicher gehalten und beim Ausschalten der Ansicht verworfen.</li>
+                <li><strong>Widerruf:</strong> Ausschalten stoppt neue Uploads und merkt die Deaktivierung der öffentlichen Freigabe vor. Nach der nächsten erfolgreichen Serververbindung werden deine Strecken nicht mehr an andere ausgeliefert. Andere Karten aktualisieren sich mit der nächsten erfolgreichen Anfrage; bereits geladene Offline-Ansichten können den letzten Stand noch zeigen. Löschen entfernt auch die serverseitigen Fahrten. Keine Auswertung zu Werbezwecken.</li>
+            </ul>
+
+            <h2 id="drittanbieter">3. Drittanbieter und Netzwerkdienste</h2>
+            <p>Ohne „Statistiken teilen“ speichert CycleLine keine Server-Accounts bei uns. Für Funktionen mit Internetverbindung werden folgende <strong>unabhängige</strong> Dienste kontaktiert:</p>
+            <div class="legal-table">
+                <table>
+                    <thead>
+                        <tr><th scope="col">Dienst</th><th scope="col">Zweck</th><th scope="col">Typische Daten</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>OpenFreeMap</strong></td><td>Basiskarten-Kacheln &amp; Styles</td><td>Kartenkachel-Anfragen (Position/Zoom)</td></tr>
+                        <tr><td><strong>BRouter</strong> (öffentlich)</td><td>Radrouting / Neuberechnung</td><td>Koordinaten von Start, Via, Ziel + Profil</td></tr>
+                        <tr><td><strong>Overpass / OSM</strong></td><td>POIs, Radrouten in der Nähe</td><td>Bounding-Box / Abfrage um Standort oder Route</td></tr>
+                        <tr><td><strong>Open-Meteo</strong></td><td>Höhenanreicherung, wenn GPX keine <code>ele</code> hat</td><td>Koordinaten-Samples entlang der Route</td></tr>
+                        <tr><td><strong>Apple Weather</strong> (WeatherKit)</td><td>Wetter bei „Route bereit“</td><td>ein Punkt in der Mitte der Route</td></tr>
+                        <tr><td><strong>Apple</strong> (System)</td><td>Geocoding, Standort, TTS, Karten-Frameworks</td><td>wie von iOS bereitgestellt</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Es gelten zusätzlich die Datenschutzhinweise der jeweiligen Anbieter. Ohne Netz funktionieren Offline-Kartenkacheln (falls heruntergeladen) und eine bereits geladene GPX-Navigation eingeschränkt — <strong>Routing und Neuberechnung brauchen Internet</strong>.</p>
+
+            <h2 id="rechtsgrundlagen">4. Rechtsgrundlagen (EU/CH)</h2>
+            <ul>
+                <li><strong>Einwilligung</strong> bzw. Systemberechtigungen für Standort und optionale Hintergrundnutzung.</li>
+                <li><strong>Vertrag / App-Funktion</strong> für die von dir angeforderten Navigations- und Speicherfunktionen.</li>
+                <li>Keine Verarbeitung zu Marketingprofilen.</li>
+            </ul>
+
+            <h2 id="speicherdauer">5. Speicherdauer</h2>
+            <ul>
+                <li>Routen, Fahrten und Offline-Karten bleiben, bis du sie in der App löschst oder die App deinstallierst.</li>
+                <li>Temporäre GPX-Exportdateien im System-Temp-Ordner können vom Betriebssystem bereinigt werden.</li>
+            </ul>
+
+            <h2 id="rechte">6. Deine Rechte</h2>
+            <p>Du kannst Standort- und weitere Berechtigungen jederzeit in den <strong>iOS-Einstellungen</strong> entziehen. Lokale Daten löschen durch Entfernen von Routen/Fahrten/Offline-Karten oder Deinstallation. Anfragen zum Datenschutz: <a href="mailto:info@isupport.ch">info@isupport.ch</a>.</p>
+
+            <h2 id="kinder">7. Kinder</h2>
+            <p>CycleLine richtet sich nicht an Kinder unter 13 Jahren und verlangt kein Konto.</p>
+
+            <h2 id="aenderungen">8. Änderungen</h2>
+            <p>Wir aktualisieren diese Erklärung bei wesentlichen Funktions- oder Datenänderungen und vermerken das Datum oben.</p>
+
+            <p><a href="cycleline.html">← CycleLine</a></p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <strong>iSupport.ch</strong>
+                <p>Apps aus der Schweiz – persönlich entwickelt.</p>
+            </div>
+            <nav aria-label="Apps">
+                <h2>Apps</h2>
+                <ul>
+                    <li><a href="cycleline.html">CycleLine</a></li>
+                    <li><a href="quiz-organizer.html">Quiz Organizer</a></li>
+                    <li><a href="badi-app.html">Badi App</a></li>
+                    <li><a href="drawvision.html">DrawVision</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2>Kontakt</h2>
+                <ul>
+                    <li><a href="mailto:info@isupport.ch">info@isupport.ch</a></li>
+                    <li><a href="datenschutz.html">Impressum &amp; Datenschutz</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container">
+            <p class="footer-bottom">&copy; 2026 iSupport.ch · Apple, iPhone, iPad, Mac und Apple Vision Pro sind Marken von Apple Inc.</p>
+        </div>
+    </footer>
+</body>
+</html>
