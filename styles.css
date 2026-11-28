@@ -70,6 +70,15 @@
     --feature-accent: #fc2c44;
 }
 
+.theme-tattoo {
+    --panel: #16100e;
+    --panel-ink: #f6f1ea;
+    --panel-muted: #cbbfb6;
+    --accent: #ff4d45;
+    --accent-ink: #16100e;
+    --feature-accent: #d4332c;
+}
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 72px;
