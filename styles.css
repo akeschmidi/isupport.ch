@@ -61,6 +61,15 @@
     --feature-accent: #2f5bd3;
 }
 
+.theme-heartbridge {
+    --panel: #040820;
+    --panel-ink: #f4f5f8;
+    --panel-muted: #c5cad8;
+    --accent: #fc2c44;
+    --accent-ink: #040820;
+    --feature-accent: #fc2c44;
+}
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 72px;
@@ -459,6 +468,11 @@ h3 {
 .media-phones > img:nth-child(2) {
     width: 34%;
     max-width: 250px;
+}
+
+.media-phones.media-one > img {
+    width: 52%;
+    max-width: 280px;
 }
 
 .media-combo {
