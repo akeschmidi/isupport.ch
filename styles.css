@@ -71,11 +71,11 @@
 }
 
 .theme-tattoo {
-    --panel: #16100e;
+    --panel: #2a1c18;
     --panel-ink: #f6f1ea;
-    --panel-muted: #cbbfb6;
-    --accent: #ff4d45;
-    --accent-ink: #16100e;
+    --panel-muted: #e4d5cb;
+    --accent: #ff5a45;
+    --accent-ink: #2a1c18;
     --feature-accent: #d4332c;
 }
 
@@ -484,6 +484,34 @@ h3 {
     max-width: 280px;
 }
 
+/* Two phones, the first sitting higher, so a dark screen still reads on a dark panel. */
+.media-phones.media-pair {
+    align-items: flex-end;
+    gap: 18px;
+}
+
+.media-phones.media-pair > img,
+.media-phones.media-pair > img:nth-child(2) {
+    width: 46%;
+    max-width: 270px;
+}
+
+.media-phones.media-pair > img:first-child {
+    margin-bottom: 56px;
+}
+
+.theme-tattoo .app-hero .app-icon,
+.theme-tattoo.showcase .app-icon,
+.theme-tattoo .cta .app-icon {
+    box-shadow: 0 0 0 1px rgba(246, 241, 234, 0.28), 0 16px 32px -18px rgba(0, 0, 0, 0.85);
+}
+
+.theme-tattoo .app-hero .device-phone,
+.theme-tattoo.showcase .device-phone {
+    border-color: #140e0c;
+    box-shadow: 0 0 0 1px rgba(246, 241, 234, 0.32), 0 30px 50px -22px rgba(0, 0, 0, 0.65);
+}
+
 .media-combo {
     position: relative;
     padding: 0 6% 6% 0;
@@ -595,6 +623,10 @@ h3 {
     font-size: 17px;
     font-weight: 600;
     line-height: 1.35;
+}
+
+.facts-6 {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
 /* Gallery: horizontal scroller aligned with the container */
@@ -1033,6 +1065,10 @@ body:has(.lightbox[open]) {
         padding: 40px 28px;
     }
 
+    .facts-6 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
     .showcase:nth-of-type(even) .showcase-media {
         order: 0;
     }
@@ -1103,6 +1139,14 @@ body:has(.lightbox[open]) {
     .app-title .app-icon {
         width: 76px;
         height: 76px;
+    }
+
+    .facts-6 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .media-phones.media-pair > img:first-child {
+        margin-bottom: 28px;
     }
 
     .device-phone {
