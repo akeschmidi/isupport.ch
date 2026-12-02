@@ -741,6 +741,43 @@ h3 {
     font-size: 15px;
 }
 
+.steps {
+    display: grid;
+    gap: 12px;
+    list-style: none;
+}
+
+.steps li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 16px;
+    align-items: start;
+    padding: 20px 24px;
+    border-radius: 24px;
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.45;
+}
+
+.steps .step-num {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--feature-accent, var(--brand));
+    color: var(--accent-ink, #fff);
+    font-weight: 700;
+}
+
+.steps strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--ink);
+    font-size: 17px;
+}
+
 /* Download CTA */
 .cta {
     display: flex;
