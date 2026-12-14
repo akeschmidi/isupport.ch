@@ -48,3 +48,44 @@ if (galleries.length) {
         if (event.key === 'ArrowRight') show(index + 1);
     });
 }
+
+// Smooth scroll-reveal animations (progressive enhancement, respects reduced motion).
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('has-reveal');
+
+    const revealGroups = [
+        '.hero-apps .app-tile',
+        '.facts div',
+        '.features .feature',
+        '.steps li',
+        '.stats div',
+        '.contact-card'
+    ];
+
+    revealGroups.forEach((selector) => {
+        document.querySelectorAll(selector).forEach((el, index) => {
+            el.style.setProperty('--reveal-delay', `${(index % 6) * 65}ms`);
+        });
+    });
+
+    const revealTargets = document.querySelectorAll(
+        '.section-head, .hero-apps .app-tile, .showcase, .facts div, .feature, .steps li, .cta, .about, .stats div, .contact-card'
+    );
+
+    revealTargets.forEach((el) => el.classList.add('reveal'));
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            });
+        },
+        { threshold: 0.08, rootMargin: '0px 0px -32px 0px' }
+    );
+
+    revealTargets.forEach((el) => observer.observe(el));
+}
