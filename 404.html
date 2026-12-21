@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seite nicht gefunden | iSupport.ch</title>
     <meta name="robots" content="noindex">
-    <meta name="theme-color" content="#f5f5f7">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/png" href="images/Profilbilder/ProfilFoto_Blau.png">
 </head>
@@ -19,6 +21,7 @@
             </a>
             <ul class="nav-menu">
                 <li><a href="/#apps">Apps</a></li>
+                <li><a href="/#about">Über mich</a></li>
                 <li><a href="/#contact" class="nav-cta">Kontakt</a></li>
             </ul>
         </nav>
@@ -27,8 +30,38 @@
         <div class="container legal">
             <h1>Seite nicht gefunden</h1>
             <p>Diese Adresse gibt es auf iSupport.ch nicht.</p>
-            <p><a href="/">Zur Startseite</a></p>
+            <div class="actions"><a href="/" class="btn btn-primary">Zur Startseite</a></div>
         </div>
     </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <strong>iSupport.ch</strong>
+                <p>Apps aus der Schweiz – persönlich entwickelt.</p>
+            </div>
+            <nav aria-label="Apps">
+                <h2>Apps</h2>
+                <ul>
+                    <li><a href="/cycleline">CycleLine</a></li>
+                    <li><a href="/quiz-organizer">Quiz Organizer</a></li>
+                    <li><a href="/badi-app">Badi App</a></li>
+                    <li><a href="/drawvision">DrawVision</a></li>
+                    <li><a href="/heartbridge">HeartBridge</a></li>
+                    <li><a href="/tattoo-studio">TattooManager</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2>Kontakt</h2>
+                <ul>
+                    <li><a href="mailto:info@isupport.ch">info@isupport.ch</a></li>
+                    <li><a href="/datenschutz">Impressum &amp; Datenschutz</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container">
+            <p class="footer-bottom">&copy; 2026 iSupport.ch · Apple, iPhone, iPad, Mac, Apple Watch und Apple Vision Pro sind Marken von Apple Inc.</p>
+        </div>
+    </footer>
 </body>
 </html>
