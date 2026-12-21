@@ -1,0 +1,12 @@
+name = "isupport-origin"
+main = "origin-worker.js"
+compatibility_date = "2026-08-17"
+account_id = "486f90bc49da014a81ffff22307efb63"
+
+[[routes]]
+pattern = "isupport.ch/*"
+zone_name = "isupport.ch"
+
+[[routes]]
+pattern = "www.isupport.ch/*"
+zone_name = "isupport.ch"

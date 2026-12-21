@@ -4,3 +4,5 @@
 .assetsignore export-ignore
 wrangler.toml export-ignore
 deploy.sh export-ignore
+origin-worker.js export-ignore
+wrangler.worker.toml export-ignore
